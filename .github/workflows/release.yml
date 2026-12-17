@@ -1,0 +1,26 @@
+# Pubblica l'APK come release, così i browser lo scaricano come app Android.
+# Parte da solo ogni volta che cambia AgenziaNebbia.apk.
+name: Release APK
+on:
+  push:
+    branches: [main]
+    paths: [AgenziaNebbia.apk, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versione dal README
+        id: v
+        run: echo "ver=$(grep -oP 'versione \K[0-9][0-9.]*' README.md | head -1)" >> "$GITHUB_OUTPUT"
+      - name: Pubblica la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete ultima --yes --cleanup-tag || true
+          gh release create ultima AgenziaNebbia.apk --latest \
+            --title "Agenzia Nebbia ${{ steps.v.outputs.ver }}" \
+            --notes "APK per Android. Si installa sopra la versione precedente: i progressi restano."

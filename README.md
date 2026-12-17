@@ -23,11 +23,11 @@ Nessun timer, tentativi illimitati, tre indizi per passo e un punteggio a zampet
 
 ## Come installarlo (Android)
 
-1. Vai su **[Releases](../../releases/latest)** e scarica `AgenziaNebbia.apk` dal telefono.
+1. Dal telefono, tocca **[⬇ Scarica AgenziaNebbia.apk](https://github.com/EsterAlyssa/agenzia-nebbia/raw/main/AgenziaNebbia.apk)** (versione 3.7).
 2. Aprilo. Android chiede di permettere l'installazione da questa fonte (browser o app dei file): conferma.
 3. Play Protect può mostrare un avviso perché l'app non viene dal Play Store: scegli di installare comunque.
 
-**Aggiornamenti**: scarica il nuovo APK dalla stessa pagina e installalo sopra. I progressi restano.
+**Aggiornamenti**: lo stesso link scarica sempre l'ultima versione; installala sopra. I progressi restano.
 
 Il gioco funziona **completamente offline**.
 
@@ -41,4 +41,4 @@ prima di cambiare telefono: contiene solo i progressi del gioco.
 ## Versioni
 
 Il numero di versione è nella schermata iniziale; le novità di ogni versione sono nel Menu
-e nelle note di ogni release.
+(☰ → Novità di ogni versione).

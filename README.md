@@ -14,16 +14,19 @@ scrivendo **comandi veri** in un terminale simulato e giocando a **minigiochi a 
 
 ## Cosa si impara
 
-- **Parte 1, Data Engineering** (5 casi): ciclo di vita del dato, OLTP e OLAP, ACID, formati (Parquet, Delta),
+- **Parte 1, Data Engineering** (6 casi): ciclo di vita del dato, OLTP e OLAP, ACID, formati (Parquet, Delta),
   Lakehouse e Medallion, cron, ETL ed ELT, Airflow, idempotenza, Kafka e streaming, star schema e SCD,
-  SQL con window function e CTE, qualità dei dati e GDPR, Spark e Databricks.
-- **Parte 2, DevOps** (3 casi): Linux, Git, Docker, Kubernetes, Terraform.
+  SQL con window function e CTE, qualità dei dati e GDPR, Spark e Databricks,
+  e un database costruito da zero (tabelle, chiavi, vincoli, indici) con pandas e Git.
+- **Parte 2, DevOps** (7 casi): Linux, Git in squadra (rami, conflitti, pull request), test con pytest, versioni,
+  Scrum e Kanban, DORA e CALMS, reti (DNS, porte, firewall, HTTP, reverse proxy), Docker, CI/CD con GitHub Actions,
+  DevSecOps, cloud AWS (S3, IAM, zone), Ansible, osservabilità e SLO, Bash, Kubernetes, Terraform.
 
 Nessun timer, tentativi illimitati, tre indizi per passo e un punteggio a zampette 🐾.
 
 ## Come installarlo (Android)
 
-1. Dal telefono, tocca **[⬇ Scarica AgenziaNebbia.apk](https://github.com/EsterAlyssa/agenzia-nebbia/raw/main/AgenziaNebbia.apk)** (versione 3.7).
+1. Dal telefono, tocca **[⬇ Scarica AgenziaNebbia.apk](https://github.com/EsterAlyssa/agenzia-nebbia/raw/main/AgenziaNebbia.apk)** (versione 4.0).
 2. Aprilo. Android chiede di permettere l'installazione da questa fonte (browser o app dei file): conferma.
 3. Play Protect può mostrare un avviso perché l'app non viene dal Play Store: scegli di installare comunque.
 
